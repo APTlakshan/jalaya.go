@@ -41,7 +41,7 @@ export const CONTACT_CHANNELS: ContactChannelItem[] = [
   {
     id: "facebook",
     label: "Facebook",
-    href: "https://www.facebook.com/jalaya.go",
+    href: "https://www.facebook.com/share/18sBqLz7t5/?mibextid=wwXIfr",
     external: true,
   },
   {
