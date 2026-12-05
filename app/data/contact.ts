@@ -53,7 +53,7 @@ export const CONTACT_CHANNELS: ContactChannelItem[] = [
   {
     id: "googleMaps",
     label: "Google Maps ",
-    href: "https://g.page/r/CVERfd5G4qlNEBM/review",
+    href: "https://maps.app.goo.gl/MfSbEJqKuSNne3du6",
     external: true,
   },
 ];
