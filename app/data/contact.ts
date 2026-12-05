@@ -1,13 +1,13 @@
 import guidePhoto from "../photos/grabfy-DaDReKiDy95-1.jpg";
 
 export const GUIDE_DETAILS = {
-  businessName: "Jalaya. Go",
+  businessName: "Jalayago",
   guideName: "Yasangala Ravinatha",
   description:
     "Area Tour Guide (Uva Province) · Licensed Tourist Driver · Landscape Architect",
   photo: {
     src: guidePhoto,
-    alt: "Yasangala Ravinatha — Jalaya. Go tour guide in Uva Province mountains",
+    alt: "Yasangala Ravinatha — Jalayago tour guide in Uva Province mountains",
   },
 } as const;
 
