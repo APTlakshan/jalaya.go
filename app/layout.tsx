@@ -17,9 +17,13 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Jalayago — Yasangala Ravinatha",
+  title: "Jalayago by Yasangala Ravinatha",
   description:
     "Yasangala Ravinatha · Area Tour Guide (Uva Province), Licensed Tourist Driver & Landscape Architect.",
+  icons: {
+    icon: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export const viewport: Viewport = {
